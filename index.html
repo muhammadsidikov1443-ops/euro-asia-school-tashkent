@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Euro Asia School in Tashkent — Международная школа</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Новогодняя декоративная полоса в самом верху -->
+    <div class="festive-strip" aria-hidden="true"></div>
+
+    <!-- Верхняя информационная панель -->
+    <div class="topbar">
+        <div class="container topbar__inner">
+            <div class="topbar__info">
+                <span data-i18n="topbar_city">г. Ташкент, Мирзо-Улугбекский район</span>
+                <span class="topbar__divider">|</span>
+                <span data-i18n="topbar_intake">Зимний набор на учебный год открыт</span>
+            </div>
+            <div class="topbar__actions">
+                <!-- Переключатель языков RU / UZ / EN -->
+                <div class="lang-switcher" role="group" aria-label="Выбор языка">
+                    <button type="button" class="lang-btn is-active" data-lang="ru">RU</button>
+                    <button type="button" class="lang-btn" data-lang="uz">UZ</button>
+                    <button type="button" class="lang-btn" data-lang="en">EN</button>
+                </div>
+
+                <a href="tel:+998712000000" class="topbar__phone">+998 (71) 200-00-00</a>
+                <button type="button" class="btn btn--sm btn--red" data-open-modal="tour" data-i18n="btn_tour">
+                    Записаться на экскурсию
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Шапка сайта и основное меню -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#top" class="logo" aria-label="Euro Asia School in Tashkent — на главную">
+                <span class="logo__badge">EA</span>
+                <span class="logo__text">
+                    <strong class="logo__title">EURO ASIA</strong>
+                    <span class="logo__subtitle">School in Tashkent</span>
+                </span>
+            </a>
+
+            <!-- Навигация для компьютера (3 основных столбца + Контакты) -->
+            <nav class="nav" aria-label="Основное меню">
+                <ul class="nav__list">
+                    <!-- Столбец 1: Программы -->
+                    <li class="nav__item">
+                        <button type="button" class="nav__trigger" aria-expanded="false">
+                            <span data-i18n="nav_programs">Программы</span>
+                            <span class="nav__arrow" aria-hidden="true">&#9662;</span>
+                        </button>
+                        <div class="dropdown">
+                            <p class="dropdown__heading" data-i18n="nav_programs">Программы</p>
+                            <ul class="dropdown__list">
+                                <li><a href="#programs-primary" class="dropdown__link" data-i18n="prog_primary">Начальная школа</a></li>
+                                <li><a href="#programs-middle" class="dropdown__link" data-i18n="prog_middle">Средняя школа</a></li>
+                                <li><a href="#programs-high" class="dropdown__link" data-i18n="prog_high">Старшая школа</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Столбец 2: Поступление -->
+                    <li class="nav__item">
+                        <button type="button" class="nav__trigger" aria-expanded="false">
+                            <span data-i18n="nav_admission">Поступление</span>
+                            <span class="nav__arrow" aria-hidden="true">&#9662;</span>
+                        </button>
+                        <div class="dropdown">
+                            <p class="dropdown__heading" data-i18n="nav_admission">Поступление</p>
+                            <ul class="dropdown__list">
+                                <li><a href="#admission-steps" class="dropdown__link" data-i18n="adm_how">Как поступить</a></li>
+                                <li><a href="#tuition" class="dropdown__link" data-i18n="adm_tuition">Стоимость обучения</a></li>
+                                <li><a href="#graduates" class="dropdown__link" data-i18n="adm_results">Результаты выпускников</a></li>
+                                <li><a href="#faq" class="dropdown__link" data-i18n="adm_faq">Частые вопросы (FAQ)</a></li>
+                                <li>
+                                    <button type="button" class="dropdown__link dropdown__link--accent" data-open-modal="tour" data-i18n="btn_tour">
+                                        Записаться на экскурсию
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Столбец 3: Школьная жизнь -->
+                    <li class="nav__item">
+                        <button type="button" class="nav__trigger" aria-expanded="false">
+                            <span data-i18n="nav_life">Школьная жизнь</span>
+                            <span class="nav__arrow" aria-hidden="true">&#9662;</span>
+                        </button>
+                        <div class="dropdown">
+                            <p class="dropdown__heading" data-i18n="nav_life">Школьная жизнь</p>
+                            <ul class="dropdown__list">
+                                <li><a href="#leadership" class="dropdown__link" data-i18n="life_leadership">Руководство</a></li>
+                                <li><a href="#careers" class="dropdown__link" data-i18n="life_careers">Карьера</a></li>
+                                <li><a href="#support" class="dropdown__link" data-i18n="life_support">Как мы поддерживаем учеников</a></li>
+                                <li><a href="#blog" class="dropdown__link" data-i18n="life_blog">Блог</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#contacts" class="nav__link" data-i18n="nav_contacts">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header__cta">
+                <button type="button" class="btn btn--red" data-open-modal="apply" data-i18n="btn_apply">
+                    Подать заявку
+                </button>
+            </div>
+
+            <!-- Кнопка открытия меню на мобильных устройствах -->
+            <button type="button" class="burger" id="burger-btn" aria-label="Открыть меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Мобильное меню (3 столбца) -->
+        <div class="mobile-menu" id="mobile-menu">
+            <div class="container mobile-menu__grid">
+                <div class="mobile-menu__col">
+                    <h3 class="mobile-menu__title" data-i18n="nav_programs">Программы</h3>
+                    <ul class="mobile-menu__list">
+                        <li><a href="#programs-primary" class="mobile-menu__link" data-i18n="prog_primary">Начальная школа</a></li>
+                        <li><a href="#programs-middle" class="mobile-menu__link" data-i18n="prog_middle">Средняя школа</a></li>
+                        <li><a href="#programs-high" class="mobile-menu__link" data-i18n="prog_high">Старшая школа</a></li>
+                    </ul>
+                </div>
+
+                <div class="mobile-menu__col">
+                    <h3 class="mobile-menu__title" data-i18n="nav_admission">Поступление</h3>
+                    <ul class="mobile-menu__list">
+                        <li><a href="#admission-steps" class="mobile-menu__link" data-i18n="adm_how">Как поступить</a></li>
+                        <li><a href="#tuition" class="mobile-menu__link" data-i18n="adm_tuition">Стоимость обучения</a></li>
+                        <li><a href="#graduates" class="mobile-menu__link" data-i18n="adm_results">Результаты выпускников</a></li>
+                        <li><a href="#faq" class="mobile-menu__link" data-i18n="adm_faq">Частые вопросы (FAQ)</a></li>
+                        <li>
+                            <button type="button" class="mobile-menu__link mobile-menu__link--accent" data-open-modal="tour" data-i18n="btn_tour">
+                                Записаться на экскурсию
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mobile-menu__col">
+                    <h3 class="mobile-menu__title" data-i18n="nav_life">Школьная жизнь</h3>
+                    <ul class="mobile-menu__list">
+                        <li><a href="#leadership" class="mobile-menu__link" data-i18n="life_leadership">Руководство</a></li>
+                        <li><a href="#careers" class="mobile-menu__link" data-i18n="life_careers">Карьера</a></li>
+                        <li><a href="#support" class="mobile-menu__link" data-i18n="life_support">Как мы поддерживаем учеников</a></li>
+                        <li><a href="#blog" class="mobile-menu__link" data-i18n="life_blog">Блог</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="container mobile-menu__footer">
+                <button type="button" class="btn btn--red btn--full" data-open-modal="apply" data-i18n="btn_apply">
+                    Подать заявку
+                </button>
+                <button type="button" class="btn btn--white btn--full" data-open-modal="tour" data-i18n="btn_tour">
+                    Записаться на экскурсию
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Главный экран (Hero) в новогодней цветовой гамме -->
+        <section class="hero">
+            <div class="snow-layer" id="snow-layer" aria-hidden="true"></div>
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <span class="hero__badge" data-i18n="hero_badge">Новогодний набор открыт</span>
+                    <h1 class="hero__title">
+                        Euro Asia School <span>in Tashkent</span>
+                    </h1>
+                    <p class="hero__description" data-i18n="hero_desc">
+                        Современная школа в Ташкенте с сильной академической базой, изучением языков,
+                        программного мышления и внимательным сопровождением каждого ученика.
+                    </p>
+                    <div class="hero__buttons">
+                        <button type="button" class="btn btn--red" data-open-modal="apply" data-i18n="btn_apply">
+                            Подать заявку
+                        </button>
+                        <button type="button" class="btn btn--white" data-open-modal="tour" data-i18n="btn_tour">
+                            Записаться на экскурсию
+                        </button>
+                    </div>
+                </div>
+
+                <aside class="hero-card" aria-label="Ключевые показатели школы">
+                    <div class="hero-card__tag" data-i18n="hero_card_tag">Праздничное предложение</div>
+                    <h2 class="hero-card__title" data-i18n="hero_card_title">Школа в цифрах</h2>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <strong class="stat-box__value">1–11</strong>
+                            <span class="stat-box__label">классы полного цикла обучения</span>
+                        </div>
+                        <div class="stat-box">
+                            <strong class="stat-box__value">до 16</strong>
+                            <span class="stat-box__label">учеников в классе для индивидуального подхода</span>
+                        </div>
+                        <div class="stat-box">
+                            <strong class="stat-box__value">3 языка</strong>
+                            <span class="stat-box__label">английский, русский и узбекский</span>
+                        </div>
+                        <div class="stat-box">
+                            <strong class="stat-box__value">08:30–17:00</strong>
+                            <span class="stat-box__label">учебный день, внеклассные студии и питание</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Раздел 1: Программы обучения -->
+        <section id="programs" class="section section--light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-header__kicker" data-i18n="prog_kicker">Образовательные ступени</span>
+                    <h2 class="section-header__title" data-i18n="nav_programs">Программы</h2>
+                    <p class="section-header__subtitle">
+                        Последовательная программа развития от первых шагов в учёбе до подготовки к университетам.
+                    </p>
+                </div>
+
+                <div class="cards-grid cards-grid--three">
+                    <article id="programs-primary" class="card card--navy">
+                        <span class="card__tag">1–4 классы</span>
+                        <h3 class="card__title" data-i18n="prog_primary">Начальная школа</h3>
+                        <p class="card__text">
+                            Формирование базовой грамотности, любви к чтению и математике, развитие логики,
+                            творчества и уверенного владения языками в комфортной среде.
+                        </p>
+                        <button type="button" class="card__action" data-open-modal="apply" data-program="Начальная школа">
+                            Подать заявку в начальную школу &rarr;
+                        </button>
+                    </article>
+
+                    <article id="programs-middle" class="card card--red">
+                        <span class="card__tag card__tag--red">5–9 классы</span>
+                        <h3 class="card__title" data-i18n="prog_middle">Средняя школа</h3>
+                        <p class="card__text">
+                            Углублённое изучение математики, естественных наук, информатики и гуманитарных предметов,
+                            проектная деятельность и участие в олимпиадах.
+                        </p>
+                        <button type="button" class="card__action" data-open-modal="apply" data-program="Средняя школа">
+                            Подать заявку в среднюю школу &rarr;
+                        </button>
+                    </article>
+
+                    <article id="programs-high" class="card card--navy">
+                        <span class="card__tag">10–11 классы</span>
+                        <h3 class="card__title" data-i18n="prog_high">Старшая школа</h3>
+                        <p class="card__text">
+                            Профильная подготовка к выпускным и международным экзаменам, академическое консультирование,
+                            развитие навыков исследований и выбор вуза.
+                        </p>
+                        <button type="button" class="card__action" data-open-modal="apply" data-program="Старшая школа">
+                            Подать заявку в старшую школу &rarr;
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Раздел 2: Поступление -->
+        <section id="admission" class="section section--white">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-header__kicker" data-i18n="adm_kicker">Приёмная кампания</span>
+                    <h2 class="section-header__title" data-i18n="nav_admission">Поступление</h2>
+                    <p class="section-header__subtitle">
+                        Прозрачные этапы зачисления, понятные условия и ориентация на сильные результаты выпускников.
+                    </p>
+                </div>
+
+                <!-- Как поступить -->
+                <div id="admission-steps" class="steps-grid">
+                    <div class="step-card step-card--navy">
+                        <span class="step-card__num">01</span>
+                        <h3 class="step-card__title">Как поступить: заявка и визит</h3>
+                        <p class="step-card__text">
+                            Оставьте заявку на сайте или запишитесь на экскурсию, чтобы познакомиться со школой.
+                        </p>
+                    </div>
+
+                    <div class="step-card">
+                        <span class="step-card__num">02</span>
+                        <h3 class="step-card__title">Собеседование и диагностика</h3>
+                        <p class="step-card__text">
+                            Проводим входную оценку знаний по ключевым предметам и беседу с ребёнком и родителями.
+                        </p>
+                    </div>
+
+                    <div class="step-card">
+                        <span class="step-card__num">03</span>
+                        <h3 class="step-card__title">Оформление документов</h3>
+                        <p class="step-card__text">
+                            Подготавливаем пакет документов и согласуем удобную ступень обучения.
+                        </p>
+                    </div>
+
+                    <div class="step-card step-card--red">
+                        <span class="step-card__num">04</span>
+                        <h3 class="step-card__title">Зачисление в класс</h3>
+                        <p class="step-card__text">
+                            Подписываем договор и помогаем ученику легко адаптироваться в новом коллективе.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Стоимость обучения (с калькулятором) и Результаты выпускников -->
+                <div class="two-col-panel">
+                    <div id="tuition" class="panel panel--light">
+                        <div>
+                            <h3 class="panel__title" data-i18n="adm_tuition">Стоимость обучения</h3>
+                            <p class="panel__text">
+                                Рассчитайте ориентировочную ежемесячную стоимость с учётом ступени обучения,
+                                дополнительных опций и новогодней скидки.
+                            </p>
+
+                            <!-- Интерактивный калькулятор стоимости -->
+                            <div class="calc-box" id="tuition-calculator">
+                                <div class="calc-box__row">
+                                    <label for="calc-stage" class="calc-box__label">Ступень обучения:</label>
+                                    <select id="calc-stage" class="form__select">
+                                        <option value="4500000" data-name="Начальная школа">Начальная школа (1–4 классы)</option>
+                                        <option value="5200000" data-name="Средняя школа">Средняя школа (5–9 классы)</option>
+                                        <option value="5900000" data-name="Старшая школа">Старшая школа (10–11 классы)</option>
+                                    </select>
+                                </div>
+
+                                <div class="calc-box__options">
+                                    <label class="calc-check">
+                                        <input type="checkbox" id="calc-meals" value="800000" checked>
+                                        <span>3-разовое горячее питание (+800 000 сум)</span>
+                                    </label>
+                                    <label class="calc-check">
+                                        <input type="checkbox" id="calc-afterschool" value="600000">
+                                        <span>Продлёнка и кружки до 17:00 (+600 000 сум)</span>
+                                    </label>
+                                    <label class="calc-check">
+                                        <input type="checkbox" id="calc-sibling">
+                                        <span>Семейная скидка на 2-го ребёнка (-10%)</span>
+                                    </label>
+                                    <label class="calc-check">
+                                        <input type="checkbox" id="calc-newyear" checked>
+                                        <span>Новогоднее предложение до 31 декабря (-10%)</span>
+                                    </label>
+                                </div>
+
+                                <div class="calc-result">
+                                    <div class="calc-result__top">
+                                        <span>Ориентировочно в месяц:</span>
+                                        <strong class="calc-result__sum" id="calc-total">4 770 000 сум</strong>
+                                    </div>
+                                    <p class="calc-result__saving" id="calc-saving">Ваша экономия по акциям: 530 000 сум/мес.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn btn--navy btn--full" id="calc-apply-btn">
+                            Зафиксировать расчёт и подать заявку
+                        </button>
+                    </div>
+
+                    <div id="graduates" class="panel panel--navy">
+                        <div>
+                            <h3 class="panel__title panel__title--white" data-i18n="adm_results">Результаты выпускников</h3>
+                            <p class="panel__text panel__text--muted">
+                                Выпускники Euro Asia School уверенно сдают экзамены, защищают проектные работы
+                                и поступают в ведущие университеты Узбекистана и зарубежных стран.
+                            </p>
+
+                            <div class="metrics-box">
+                                <div class="metric">
+                                    <strong class="metric__num">95%+</strong>
+                                    <span class="metric__desc">успешное поступление выпускников в вузы</span>
+                                </div>
+                                <div class="metric">
+                                    <strong class="metric__num">IELTS 7.5+</strong>
+                                    <span class="metric__desc">средний целевой результат старших классов</span>
+                                </div>
+                                <div class="metric">
+                                    <strong class="metric__num">SAT 1400+</strong>
+                                    <span class="metric__desc">подготовка к международным грантам</span>
+                                </div>
+                                <div class="metric">
+                                    <strong class="metric__num">Олимпиады</strong>
+                                    <span class="metric__desc">призовые места по математике и информатике</span>
+                                </div>
+                            </div>
+
+                            <div class="uni-tags">
+                                <span class="uni-tag">WIUT (Вестминстер)</span>
+                                <span class="uni-tag">INHA Tashkent</span>
+                                <span class="uni-tag">Webster University</span>
+                                <span class="uni-tag">Вузы Европы и Южной Кореи</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="panel__note">
+                                Хотите увидеть учебные пространства своими глазами? Приходите на экскурсию в кампус.
+                            </p>
+                            <button type="button" class="btn btn--red btn--full" data-open-modal="tour" data-i18n="btn_tour">
+                                Записаться на экскурсию
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Частые вопросы родителей (FAQ Аккордеон) -->
+                <div id="faq" class="faq-block">
+                    <div class="faq-block__header">
+                        <span class="section-header__kicker">Ответы на популярные вопросы</span>
+                        <h3 class="faq-block__title" data-i18n="adm_faq">Частые вопросы родителей</h3>
+                    </div>
+
+                    <div class="faq-list" id="faq-list">
+                        <div class="faq-item">
+                            <button type="button" class="faq-item__question" aria-expanded="false">
+                                <span>Со скольки лет принимают в 1 класс и нужно ли уметь читать?</span>
+                                <span class="faq-item__icon" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-item__answer" hidden>
+                                <p>
+                                    В первый класс принимаем детей с 6,5–7 лет. Умение бегло читать не является строгим требованием —
+                                    на собеседовании педагог и психолог оценивают общую готовность ребёнка к школе, внимание и коммуникацию.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button type="button" class="faq-item__question" aria-expanded="false">
+                                <span>На каком языке ведётся обучение в школе?</span>
+                                <span class="faq-item__icon" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-item__answer" hidden>
+                                <p>
+                                    В школе работают классы с русским и английским языками обучения, а также углублённым изучением
+                                    узбекского языка. Английский язык преподаётся ежедневно с разделением на уровневые группы.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button type="button" class="faq-item__question" aria-expanded="false">
+                                <span>Можно ли перевести ребёнка в середине учебного года?</span>
+                                <span class="faq-item__icon" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-item__answer" hidden>
+                                <p>
+                                    Да, перевод возможен в течение всего учебного года при наличии свободных мест в параллели.
+                                    Куратор помогает новому ученику мягко влиться в коллектив и закрыть возможные пробелы по предметам.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button type="button" class="faq-item__question" aria-expanded="false">
+                                <span>Как организованы безопасность и медицинский контроль в кампусе?</span>
+                                <span class="faq-item__icon" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-item__answer" hidden>
+                                <p>
+                                    Территория школы находится под круглосуточной охраной и видеонаблюдением, вход осуществляется
+                                    по пропускам. В течение всего учебного дня в школе дежурит квалифицированный медицинский работник.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Раздел 3: Школьная жизнь -->
+        <section id="school-life" class="section section--light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-header__kicker" data-i18n="life_kicker">Команда и среда</span>
+                    <h2 class="section-header__title" data-i18n="nav_life">Школьная жизнь</h2>
+                    <p class="section-header__subtitle">
+                        Сильная команда, забота о каждом ученике, открытые вакансии и актуальные события школы.
+                    </p>
+                </div>
+
+                <div class="life-grid">
+                    <article id="leadership" class="life-card">
+                        <h3 class="life-card__title" data-i18n="life_leadership">Руководство</h3>
+                        <p class="life-card__text">
+                            Руководство школы отвечает за академическое качество, развитие педагогического состава,
+                            безопасность и открытое взаимодействие с семьями учеников.
+                        </p>
+                        <p class="life-card__meta">Администрация и академический совет Euro Asia School</p>
+                    </article>
+
+                    <article id="careers" class="life-card">
+                        <h3 class="life-card__title" data-i18n="life_careers">Карьера</h3>
+                        <p class="life-card__text">
+                            Мы приглашаем к сотрудничеству учителей-предметников, педагогов начальных классов,
+                            кураторов и специалистов дополнительного образования.
+                        </p>
+                        <button type="button" class="link-btn" data-open-modal="apply" data-program="Карьера">
+                            Откликнуться по вопросу карьеры &rarr;
+                        </button>
+                    </article>
+
+                    <article id="support" class="life-card">
+                        <h3 class="life-card__title" data-i18n="life_support">Как мы поддерживаем учеников</h3>
+                        <ul class="support-list">
+                            <li>Сопровождение классного руководителя и куратора</li>
+                            <li>Индивидуальные консультации по учебным темам</li>
+                            <li>Психологическая поддержка и помощь в адаптации</li>
+                            <li>Профориентация и подготовка к экзаменам</li>
+                        </ul>
+                    </article>
+
+                    <article id="blog" class="life-card">
+                        <h3 class="life-card__title" data-i18n="life_blog">Блог</h3>
+                        <div class="blog-posts">
+                            <div class="blog-post">
+                                <span class="blog-post__date">Декабрь</span>
+                                <h4 class="blog-post__title">Новогодние мероприятия и итоги первого полугодия</h4>
+                            </div>
+                            <div class="blog-post">
+                                <span class="blog-post__date">Декабрь</span>
+                                <h4 class="blog-post__title">Как помочь школьнику выстроить режим учёбы и отдыха</h4>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Контакты и местонахождение в конце главного листа -->
+    <footer id="contacts" class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__info">
+                    <span class="footer__kicker">Связь со школой</span>
+                    <h2 class="footer__title" data-i18n="contacts_title">Контакты и местонахождение</h2>
+
+                    <ul class="contact-list">
+                        <li>
+                            <strong>Местонахождение:</strong>
+                            <span>г. Ташкент, Мирзо-Улугбекский район, Республика Узбекистан</span>
+                        </li>
+                        <li>
+                            <strong>Телефон:</strong>
+                            <a href="tel:+998712000000">+998 (71) 200-00-00</a>
+                        </li>
+                        <li>
+                            <strong>Электронная почта:</strong>
+                            <a href="mailto:info@euroasiaschool.uz">info@euroasiaschool.uz</a>
+                        </li>
+                        <li>
+                            <strong>Часы работы:</strong>
+                            <span>Пн–Пт: 08:30–18:00, Сб: 09:00–15:00</span>
+                        </li>
+                    </ul>
+
+                    <!-- Логистика и школьная развозка по Ташкенту -->
+                    <div class="transport-box">
+                        <h3 class="transport-box__title">Как добраться и школьный трансфер</h3>
+                        <ul class="transport-box__list">
+                            <li>Удобный подъезд со стороны Мирзо-Улугбекского и Яшнабадского районов</li>
+                            <li>10–15 минут на авто от станций метро «Буюк Ипак Йули» и «Пушкинская»</li>
+                            <li>Организованная развозка учеников по основным районам Ташкента</li>
+                        </ul>
+                    </div>
+
+                    <div class="footer__buttons">
+                        <button type="button" class="btn btn--red" data-open-modal="apply" data-i18n="btn_apply">
+                            Подать заявку
+                        </button>
+                        <button type="button" class="btn btn--white" data-open-modal="tour" data-i18n="btn_tour">
+                            Записаться на экскурсию
+                        </button>
+                    </div>
+                </div>
+
+                <div class="footer__map">
+                    <iframe
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=69.2800%2C41.3100%2C69.3600%2C41.3500&amp;layer=mapnik&amp;marker=41.3300%2C69.3200"
+                        title="Карта расположения Euro Asia School in Tashkent"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 Euro Asia School in Tashkent. Все права защищены.</p>
+                <div class="footer__links">
+                    <a href="#programs" data-i18n="nav_programs">Программы</a>
+                    <a href="#admission" data-i18n="nav_admission">Поступление</a>
+                    <a href="#school-life" data-i18n="nav_life">Школьная жизнь</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно подачи заявки / записи на экскурсию -->
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal__dialog">
+            <button type="button" class="modal__close" id="modal-close" aria-label="Закрыть окно">&times;</button>
+
+            <div id="modal-form-wrap">
+                <span class="modal__badge" id="modal-badge">Заявка</span>
+                <h3 class="modal__title" id="modal-title">Подать заявку</h3>
+                <p class="modal__subtitle" id="modal-subtitle">
+                    Заполните поля ниже, и представитель школы свяжется с вами.
+                </p>
+
+                <form id="lead-form" class="form" novalidate>
+                    <div class="form__group">
+                        <label for="parent-name" class="form__label">Имя и фамилия</label>
+                        <input
+                            type="text"
+                            id="parent-name"
+                            name="parentName"
+                            class="form__input"
+                            placeholder="Введите имя"
+                            required>
+                        <span class="form__error" id="name-error"></span>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="parent-phone" class="form__label">Телефон</label>
+                        <input
+                            type="tel"
+                            id="parent-phone"
+                            name="phone"
+                            class="form__input"
+                            placeholder="+998 (90) 000-00-00"
+                            required>
+                        <span class="form__error" id="phone-error"></span>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="program-select" class="form__label">Направление / программа</label>
+                        <select id="program-select" name="program" class="form__select">
+                            <option value="Начальная школа">Начальная школа</option>
+                            <option value="Средняя школа">Средняя школа</option>
+                            <option value="Старшая школа">Старшая школа</option>
+                            <option value="Карьера">Карьера</option>
+                        </select>
+                    </div>
+
+                    <div class="form__group" id="tour-date-group" hidden>
+                        <label for="tour-date" class="form__label">Желаемая дата экскурсии</label>
+                        <input type="date" id="tour-date" name="tourDate" class="form__input">
+                    </div>
+
+                    <div class="form__group" id="calc-summary-group" hidden>
+                        <label for="calc-summary-input" class="form__label">Предварительный расчёт</label>
+                        <input type="text" id="calc-summary-input" name="calcSummary" class="form__input" readonly>
+                    </div>
+
+                    <button type="submit" class="btn btn--red btn--full">
+                        Отправить
+                    </button>
+                </form>
+            </div>
+
+            <div class="modal__success" id="modal-success" hidden>
+                <h3 class="modal__title">Данные отправлены</h3>
+                <p class="modal__subtitle">
+                    Спасибо за обращение в Euro Asia School in Tashkent. Мы свяжемся с вами в ближайшее время.
+                </p>
+                <button type="button" class="btn btn--navy" id="modal-done-btn">Готово</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
